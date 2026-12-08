@@ -169,12 +169,14 @@ h4 {
 }
 
 h2 {
-	font-size: 2.5em;
+	font-size: 3em;
 	margin: 0em 0em 0em;
 }
-
+.contact-heading{
+	font-size: 2.3em;
+}
 h3 {
-	font-size: 2.2em;
+	font-size: 2.5em;
 	margin: 0.3em 0.1em 0em;
 }
 
@@ -216,7 +218,7 @@ main.menu ul li {
 }
 
 p {
-	margin: 0em 0em 1em;
+	margin: 0em 0em 1.5em;
 }
 
 p.description {
@@ -253,7 +255,7 @@ article {
 }
 
 p.slogan {
-	font-size: 1.5em;
+	font-size: 2em;
 	font-family: "fiona" sans-serif;
 	font-style: italic;
 	margin: 1em 0.3em 1em;
@@ -274,12 +276,16 @@ footer {
 main.home address{
 	color:rgb(242, 242, 242);
 	margin: 0em 0.3em;
+	font-size: 1.4em;
 }
 
 address p {
-	margin: 0.2em 0.3em 0.2em;
+	margin: 0.2em 0em 0.5em 0em;
 }
 
+.hours p{
+margin: 0em 0em 0.3em;
+}
 nav ul li.selected a {
 	color: rgb(226, 226, 226);
 	background-color: rgb(114, 114, 114);
