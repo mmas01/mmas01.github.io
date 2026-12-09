@@ -139,11 +139,11 @@ body {
 }
 
 .logo{
-	display:inline-block
+	display:inline-block;
 }
 
 .logo img {
-  width: 200px; /* Use pixels instead of % for logos */
+  width: 200px;
   height: auto;
   margin: 0.5em 0em 0.5em;
 	display: inline-block;
