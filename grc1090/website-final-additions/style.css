@@ -146,6 +146,8 @@ body {
   width: 200px; /* Use pixels instead of % for logos */
   height: auto;
   margin: 0.5em 0em 0.5em;
+	display: inline-block;
+  transition: transform 0.2s ease, color 0.2s ease;
 }
 
 header {
